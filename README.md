@@ -4,4 +4,4 @@
 
 - PC: TankerTingle-PC-버전.zip 압축을 풀고 TankerTingle.exe 실행
 - 안드로이드: TankerTingle-버전-arm64.apk 설치
-- 동작 시트: TankerTingle-동작시트-버전.html (브라우저로 열기)
+- 동작 시트: TankerTingle-MotionSheet-버전.html (브라우저로 열기)
